@@ -1,0 +1,10 @@
+Ana,Anic,85
+Marko,Markovic,45
+Lejla,Basic,72
+Ivan,Ilic,91
+Sara,Saric,60
+Amar,Amic,78
+Ema,Emic,55
+Mia,Matic,30
+Niko,Nikolic,67
+Tara,Taric,88
